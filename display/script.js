@@ -1,3 +1,4 @@
+//script.js
 let map;
         let userMarker;
         let parkingMarkers = [];
